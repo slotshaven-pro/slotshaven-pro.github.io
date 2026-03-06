@@ -42,6 +42,7 @@ Se også [side om synopsen ↗️]({% link sider/synopsis.md %}).
 - Overordnet beskrivelse af programmets opbygning og struktur
 - Diagrammer, visualiseringer, illustrationer, pseudokode
 - Kodegennemgang
+- Grundig redegørelse for brug af AI (hvis brugt)
 
 ## Test
 
@@ -57,3 +58,4 @@ Se også [side om synopsen ↗️]({% link sider/synopsis.md %}).
 
 - Kodebasen eller uddrag af relevante dele
 - Eventuelle ekstra diagrammer, testdata eller andet relevant materiale
+- evt. AI-prompt-historik (evt. forkortet)
