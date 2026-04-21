@@ -39,7 +39,7 @@
   category: general
   source: mkm
   description: Øvelser, guides og eksempler kan du finde her på GitHub
-  url: https://github.com/slotshaven-pro/pro2
+  url: https://github.com/slotshaven-pro/pro
 - name: Forløb Webserver
   published: true
   id: github-webserver
@@ -47,6 +47,13 @@
   source: mkm
   description: Forløb om webserver og database med python, flask og sqllite
   url: https://github.com/slotshaven-pro/webserver
+- name: Forløb OOP
+  published: true
+  id: github-oop
+  category: general
+  source: mkm
+  description: Forløb om klasser og objekt-orienteret programmering
+  url: https://github.com/slotshaven-pro/oop/
 - name: Python-guide
   published: true
   id: skillzam

@@ -12,6 +12,8 @@ Vores egne repoer på GitHub.
 
 {% include link_by_id.html id="github-webserver" style="verbose"%}
 
+{% include link_by_id.html id="github-oop" style="verbose"%}
+
 ## Lærebøger
 
 Lærebog på Systime.
