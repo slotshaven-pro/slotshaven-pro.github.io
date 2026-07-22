@@ -4,7 +4,7 @@ description: '- kode og udvikling'
 published: yes
 permalink: /om
 ---
-Programmering B er fra 2025 et studieretningsfag på MAT-PRO-linjen på HTX Slotshaven.
+På HTX Slotshaven er Programmering B et studieretningsfag på MAT-PRO-linjen.
 
 Der undervises i programmeringssproget Python.
 
@@ -80,5 +80,3 @@ Undervisningsformen differentieres således, at alle elever udvikler sig i under
 
 **Vejledning til læreplan**
 {% include link_by_id.html id="vejledning-programmering" %}
-
-
