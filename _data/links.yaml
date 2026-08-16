@@ -17,7 +17,7 @@
   id: programmering
   category: ebog
   source: systime
-  description: En lærebog til faget Programmering B & C
+  description: En lærebog til faget Programmering B & C fra systime
   url: https://programmering.systime.dk/
 - name: Python 3 Documentation
   published: true
@@ -31,14 +31,14 @@
   id: github-material
   category: general
   source: mkm
-  description: Øvelser, guides og eksempler kan du finde her på GitHub
+  description: Øvelser, guides og eksempler
   url: https://github.com/slotshaven-pro/pro
 - name: Forløb Webserver
   published: true
   id: github-webserver
   category: general
   source: mkm
-  description: Forløb om webserver og database med python, flask og sqllite
+  description: Forløb om webserver og database med python, flask og sqlite
   url: https://github.com/slotshaven-pro/webserver
 - name: Forløb OOP
   published: true

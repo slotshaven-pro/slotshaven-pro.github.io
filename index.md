@@ -2,21 +2,15 @@
 title: Programmering B
 author: mkm
 ---
-På dette sted finder man materiale til undervisningen i Programmering B på Slotshaven Gymnasium.
-
-Der undervises i programmeringssproget Python.
+På dette sted finder man information om undervisningen i Programmering B på Slotshaven Gymnasium.
 
 På HTX Slotshaven er Programmering B et studieretningsfag på MAT-PRO-linjen.
 
-## Eksamen
-
-Som studieretningsfag er der obligatorisk årsprøve i 2g og afsluttende eksamen i 3g (hvis faget udtrækkes).
-
-[Læs mere om eksamen ↗️]({% link sider/eksamen.md %}).
+Der undervises i programmeringssproget Python.
 
 ## Undervisningsmateriale
 
-Vores egne repoer på GitHub.
+Vi benytter GitHub til at dele undervisningsmateriale.
 
 {% include link_by_id.html id="github-material" style="verbose" %}
 
@@ -24,22 +18,25 @@ Vores egne repoer på GitHub.
 
 {% include link_by_id.html id="github-oop" style="verbose"%}
 
-## Lærebøger
+## Eksamen
 
-Lærebog på Systime.
+Som studieretningsfag er der obligatorisk årsprøve i 2g og afsluttende eksamen i 3g (hvis faget udtrækkes).
+
+[Læs mere om eksamen ↗️]({% link sider/eksamen.md %}).
+
+## Lærebøger
 
 {% include link_by_id.html id="programmering" style="verbose" %}
 
 ## Læreplan
 
-{% include link_by_id.html id="laereplan-programmering" %}
+{% include link_by_id.html id="laereplan-programmering" style="verbose" %}
 
-**Vejledning til læreplan**
-{% include link_by_id.html id="vejledning-programmering" %}
+{% include link_by_id.html id="vejledning-programmering" style="verbose" %}
 
-## Websteder
+## Nyttige websteder
 
-Informative websteder.
+Informative websteder med materiale om Python.
 
 {% include link_by_id.html id="python-3-docs" style="verbose" %}
 
