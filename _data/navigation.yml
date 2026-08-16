@@ -1,8 +1,0 @@
-- name: Hjem
-  url: /
-- name: Emner
-  url: /emner
-- name: Værktøjer
-  url: /vaerktoejer
-- name: Om faget
-  url: /om
