@@ -1,0 +1,63 @@
+- name: Læreplan for Programmering B
+  published: true
+  id: laereplan-programmering
+  category: regler
+  source: uvm
+  description: Undervisningsministeriets læreplan for faget Programmering B (HTX).
+  url: https://www.uvm.dk/-/media/filer/uvm/gym-laereplaner-2017/valgfag/programmering-b-valgfag-august-2017.pdf
+- name: Vejledning til læreplan for Programmering B
+  published: true
+  id: vejledning-programmering
+  category: regler
+  source: uvm
+  description: Undervisningsministeriets vejledning til læreplan for Programmering B (HTX).
+  url: https://www.uvm.dk/-/media/filer/uvm/udd/gym/pdf23/aug/vejledninger/240807-vejledning-til-programmering-b--valgfag.pdf
+- name: Programmering
+  published: true
+  id: programmering
+  category: ebog
+  source: systime
+  description: En lærebog til faget Programmering B & C
+  url: https://programmering.systime.dk/
+- name: Python 3 Documentation
+  published: true
+  id: python-3-docs
+  category: dokumentation
+  source: python
+  description: Officiel dokumentation for Python version 3.12.10.
+  url: https://docs.python.org/3/
+- name: Materiale
+  published: true
+  id: github-material
+  category: general
+  source: mkm
+  description: Øvelser, guides og eksempler kan du finde her på GitHub
+  url: https://github.com/slotshaven-pro/pro
+- name: Forløb Webserver
+  published: true
+  id: github-webserver
+  category: general
+  source: mkm
+  description: Forløb om webserver og database med python, flask og sqllite
+  url: https://github.com/slotshaven-pro/webserver
+- name: Forløb OOP
+  published: true
+  id: github-oop
+  category: general
+  source: mkm
+  description: Forløb om klasser og objekt-orienteret programmering
+  url: https://github.com/slotshaven-pro/oop/
+- name: Python-guide
+  published: true
+  id: skillzam
+  category: dokumentation
+  source: slotshaven
+  description: En rigtig god guide til Python
+  url: https://skillzam.com/notes/pythonNotes.html
+- name: Real Python
+  published: true
+  id: realpython
+  category: dokumentation
+  source: realpython
+  description: Artikler, vejledninger og quizzer til Python-programmering.
+  url: https://realpython.com/

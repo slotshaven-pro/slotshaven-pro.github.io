@@ -27,3 +27,5 @@ Informative websteder.
 {% include link_by_id.html id="python-3-docs" style="verbose" %}
 
 {% include link_by_id.html id="skillzam" style="verbose" %}
+
+{% include link_by_id.html id="realpython" style="verbose" %}
