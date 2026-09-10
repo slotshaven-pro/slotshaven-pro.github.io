@@ -28,6 +28,8 @@ Se [eksempel på opbygning af synopsis ↗️]({% link sider/synopsis-skabelon.m
 
 Vær særlig opmærksom på at dokumentere brugen af AI.
 
+Hvis der anvendes AI, skal der bruges instruktionsfiler som tilføjes projektet. Instruktionsfiler (fx `AGENTS.md`, `copilot-instructions.md`) skal betragtes som en del af koden og anbringes i bilag.
+
+Relevant prompt-historik skal dokumenteres i bilag. Bed evt. din AI om at logge al kommunikation til en log-fil.
+
 AI-genereret kode skal deklareres - det skal altså fremgå at det er genereret af AI.
-Relevant prompt-historik skal dokumenteres i bilag. Bed evt. din AI om at logge al kommunikation.
-Instruktionsfiler (`AGENTS.md`, `copilot-instructions.md`) skal i bilag.
