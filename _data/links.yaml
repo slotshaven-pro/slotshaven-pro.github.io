@@ -4,14 +4,14 @@
   category: regler
   source: uvm
   description: Undervisningsministeriets læreplan for faget Programmering B (HTX).
-  url: https://www.uvm.dk/-/media/filer/uvm/gym-laereplaner-2017/valgfag/programmering-b-valgfag-august-2017.pdf
+  url: https://uvm.dk/media/tvyf02k3/programmering-b-valgfag-august-2017.pdf
 - name: Vejledning til læreplan for Programmering B
   published: true
   id: vejledning-programmering
   category: regler
   source: uvm
   description: Undervisningsministeriets vejledning til læreplan for Programmering B (HTX).
-  url: https://www.uvm.dk/-/media/filer/uvm/udd/gym/pdf23/aug/vejledninger/240807-vejledning-til-programmering-b--valgfag.pdf
+  url: https://uvm.dk/media/0hzf04hs/250819-vejledning-til-programmering-b-valgfag-2025.pdf
 - name: Programmering
   published: true
   id: programmering
@@ -24,7 +24,7 @@
   id: python-3-docs
   category: dokumentation
   source: python
-  description: Officiel dokumentation for Python version 3.12.10.
+  description: Officiel dokumentation for nyeste Python version
   url: https://docs.python.org/3/
 - name: Materiale
   published: true
@@ -52,12 +52,12 @@
   id: skillzam
   category: dokumentation
   source: slotshaven
-  description: En rigtig god guide til Python
+  description: En fornuftig guide til Python
   url: https://skillzam.com/notes/pythonNotes.html
-- name: Real Python
+- name: Python Lab
   published: true
-  id: realpython
+  id: codeorg
   category: dokumentation
-  source: realpython
-  description: Artikler, vejledninger og quizzer til Python-programmering.
-  url: https://realpython.com/
+  source: codeorg
+  description: Online editor til Python-kode
+  url: https://studio.code.org/projects/pythonlab/

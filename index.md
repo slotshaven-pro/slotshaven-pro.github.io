@@ -22,7 +22,7 @@ Vi benytter GitHub til at dele undervisningsmateriale.
 
 Som studieretningsfag er der obligatorisk årsprøve i 2g og afsluttende eksamen i 3g (hvis faget udtrækkes).
 
-[Læs mere om eksamen ↗️]({% link sider/eksamen.md %}).
+[Læs mere om eksamen ↗️]({% link sider/eksamen.md %}), [hvad en synopsis er]({% link sider/synopsis.md %}) og se et forslag til en [synopsis (skabelon)]({% link sider/synopsis-skabelon.md %})
 
 ## Lærebøger
 
@@ -42,4 +42,4 @@ Informative websteder med materiale om Python.
 
 {% include link_by_id.html id="skillzam" style="verbose" %}
 
-{% include link_by_id.html id="realpython" style="verbose" %}
+{% include link_by_id.html id="codeorg" style="verbose" %}
