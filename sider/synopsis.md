@@ -24,6 +24,8 @@ Husk også henvisninger. Det er et krav, at der inddrages pålidelige og officie
 
 Se [eksempel på opbygning af synopsis ↗️]({% link sider/synopsis-skabelon.md %}).
 
+Læs også mere i kapitel 5.6 Synopsis i [lærebogen hos Systime](https://programmering.systime.dk/?id=200).
+
 ## AI
 
 Vær særlig opmærksom på at dokumentere brugen af AI.
